@@ -1,0 +1,5 @@
+1."Kompyuter" klassini yaratish va undan "Noutbuk" va "Planshet" klasslarini voris qilish.
+2."Xodim" klassini yaratib, undan "Menejer" va "Dasturchi" klasslarini hosil qilish.
+3."Transport" klassini yaratib, undan "Avtobus" va "Samolyot" klasslarini meros olish.
+4.Vorislikda super() funksiyasidan foydalanish.
+5.Voris klassga yangi metod qo‘shib, uni sinash.
